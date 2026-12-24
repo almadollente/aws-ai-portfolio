@@ -182,8 +182,8 @@ Required by the course AI Use Policy. Write none if you used no AI.
 
 ## 7. Before you submit
 
-- [ ] Predictions written before running
-- [ ] Actual results recorded, including the ones I got wrong
-- [ ] Exact error text captured for every break it item
-- [ ] Reflection written by me
-- [ ] Files uploaded individually, no archive
+- [x] Predictions written before running
+- [x] Actual results recorded, including the ones I got wrong
+- [x] Exact error text captured for every break it item
+- [x] Reflection written by me
+- [x] Files uploaded individually, no archive
