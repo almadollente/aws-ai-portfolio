@@ -1,0 +1,1 @@
+Amazon Elastic Compute Cloud (Amazon EC2) provides resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers. EC2 gives you complete control of your computing resources, lets you select instance types optimized for compute, memory, storage, or GPU workloads, and bills on a pay-as-you-go basis.

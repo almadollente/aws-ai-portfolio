@@ -1,0 +1,1 @@
+Amazon Elastic Block Store (Amazon EBS) provides persistent block-level storage volumes for use with Amazon EC2 instances. Each EBS volume is automatically replicated within its Availability Zone to protect against component failure. Common volume types include General Purpose SSD (gp3) and Provisioned IOPS SSD (io2).

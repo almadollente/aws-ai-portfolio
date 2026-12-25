@@ -1,0 +1,1 @@
+Amazon DynamoDB is a fully managed, serverless key-value and document NoSQL database that delivers single-digit millisecond performance at any scale. It handles automatic scaling, built-in security, backup and restore, and in-memory caching for internet-scale applications.

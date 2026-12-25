@@ -1,0 +1,1 @@
+AWS Lambda lets you run code without provisioning or managing servers. You pay only for the compute time you consume—there is no charge when your code is not running. Lambda executes your code in response to events such as changes to data in an Amazon S3 bucket or updates to a DynamoDB table, and automatically scales from a few requests per day to thousands per second.
