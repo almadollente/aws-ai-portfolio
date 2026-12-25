@@ -1,1 +1,41 @@
-
+ticket_id,ticket_text,gold_department,gold_urgency
+E001,My invoice for June does not match my plan. Whenever you get a chance.,billing,low
+E002,The export button returns a 500 error. No rush.,technical,low
+E003,Order 30675 shows delivered but nothing arrived.,shipping,normal
+E004,I need to transfer ownership of this account.,account,normal
+E005,I was charged twice for order 62247. Thanks for your help.,billing,normal
+E006,API calls fail with a timeout after 30 seconds. We go live tomorrow.,technical,high
+E007,Tracking for order 62467 has not updated in six days. We go live tomorrow.,shipping,high
+E008,I need to transfer ownership of this account. This is blocking our whole team.,account,high
+E009,Please explain the November line item on my statement. Low priority.,billing,low
+E010,API calls fail with a timeout after 30 seconds. Low priority.,technical,low
+E011,Tracking for order 39394 has not updated in six days. Whenever you get a chance.,shipping,low
+E012,How do I add a second administrator?,account,normal
+E013,My invoice for November does not match my plan.,billing,normal
+E014,The export button returns a 500 error. We go live tomorrow.,technical,high
+E015,Can I change the delivery address on order 70135? We go live tomorrow.,shipping,high
+E016,I need to transfer ownership of this account. We go live tomorrow.,account,high
+E017,I cancelled in September but was billed again. Production is down.,billing,high
+E018,The dashboard has not loaded since the September update. Whenever you get a chance.,technical,low
+E019,Package for order 29445 arrived crushed. No rush.,shipping,low
+E020,How do I add a second administrator? Low priority.,account,low
+E021,My invoice for March does not match my plan. Production is down.,billing,high
+E022,The export button returns a 500 error.,technical,normal
+E023,Package for order 45067 arrived crushed.,shipping,normal
+E024,How do I add a second administrator? Production is down.,account,high
+E025,Please explain the September line item on my statement. This is blocking our whole team.,billing,high
+E026,The dashboard has not loaded since the January update. We go live tomorrow.,technical,high
+E027,Order 65890 shows delivered but nothing arrived. No rush.,shipping,low
+E028,I cannot change the email on my profile. This is blocking our whole team.,account,high
+E029,Please explain the January line item on my statement. No rush.,billing,low
+E030,The dashboard has not loaded since the March update.,technical,normal
+E031,Order 54099 shows delivered but nothing arrived.,shipping,normal
+E032,I need to transfer ownership of this account.,account,normal
+E033,I cancelled in June but was billed again. We go live tomorrow.,billing,high
+E034,The dashboard has not loaded since the January update. Production is down.,technical,high
+E035,Can I change the delivery address on order 26027? We go live tomorrow.,shipping,high
+E036,How do I add a second administrator? Whenever you get a chance.,account,low
+E037,My invoice for January does not match my plan. No rush.,billing,low
+E038,The export button returns a 500 error. No rush.,technical,low
+E039,Order 57323 shows delivered but nothing arrived.,shipping,normal
+E040,How do I add a second administrator?,account,normal
